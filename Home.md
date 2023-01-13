@@ -1,3 +1,3 @@
 Welcome to the PublicHelloWorld wiki!
 
-[New Page](New Page)
+[New Page](New%20Page)
